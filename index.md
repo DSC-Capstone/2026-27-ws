@@ -73,7 +73,7 @@ nav_order: 1
 -->
 
 
-### Fall 2026 Schedule
+### Winter 2027 Schedule
 
 <table>
     <colgroup>
