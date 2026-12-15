@@ -13,8 +13,8 @@ nav_exclude: true
 
 ---
 
-- Checkpoint due **Sunday, February 15th**
-- Final submission due **Sunday, March 8th**
+- Checkpoint due **TBD**
+- Final submission due **TBD**
 - Graded by **your TA**
 
 ---
