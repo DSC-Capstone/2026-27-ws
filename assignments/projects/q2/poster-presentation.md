@@ -12,10 +12,10 @@ nav_exclude: true
 [🔙 to the main Quarter 2 Project page](../)
 
 ---
-- Poster checkpoint due **Sunday, February 22nd**
+- Poster checkpoint due **TBDd**
 - Presentation checkpoint delivered during **Week 9**
-- Final poster due **Sunday, March 8th**
-- Presentation delivered at [**capstone showcase on Friday, March 13th**](https://dsc-capstone.org/showcase-26)
+- Final poster due **TBD**
+- Presentation delivered at [**capstone showcase on TBD**](#)
 - Poster content graded by **mentors**, presentation graded by **your TA**
 
 [Submit your poster for printing to Triton Print by March 8th. Final submissions of all material for the capstone project will be due by 8th March](){: .btn .btn-blue }
@@ -32,7 +32,7 @@ nav_exclude: true
 
 ## Overview
 
-The capstone showcase on **Friday, March 13th** will be a poster session, which means you will present your project using a poster. During your assigned block, you and your group will stand next to your poster as attendees approach you to ask and hear about your work.
+The capstone showcase  will be a poster session, which means you will present your project using a poster. During your assigned block, you and your group will stand next to your poster as attendees approach you to ask and hear about your work.
 
 If you've never seen a poster session before, you can see footage of the 2018 CSE Internship Symposium poster session below.
 
@@ -40,7 +40,7 @@ If you've never seen a poster session before, you can see footage of the 2018 CS
 
 And here's a picture of an older capstone showcase (which was the first in-person capstone showcase):
 
-<center><img src="https://dsc-capstone.org/2024-25/assignments/projects/q2/assets/showcase.jpeg" width="85%"></center>
+<center><img src="https://dsc-capstone.org/2026-27-ws/assignments/projects/q2/assets/showcase.jpeg" width="85%"></center>
 
 That'll be you soon!
 
@@ -69,7 +69,7 @@ Keep your elevator pitch short, no more than 2 minutes long. This is so that, af
 
 The first key to success is rehearsing your elevator pitch. You'll be required to do this with your mentor in section, and with TAs in Week 8. But you'll need to practice much, much more than twice – in the weeks leading up to the showcase, plan to practice your elevator pitch repeatedly with friends and family of a variety of academic backgrounds. **No matter how confident you are in your presentation skills, practice, practice, practice!**
 
-When practicing your elevator pitch, you may find it useful to use slides to _structure_ your presentation (though, of course, you will **not** be able to actually present the slides at the poster session). We suggested this approach in the [Quarter 2 Proposal Elevator Pitch](https://dsc-capstone.org/2024-25/assignments/projects/q2-proposal/#tips) assignment in Quarter 1. **Ultimately, though, you'll need to be able to deliver your elevator pitch without referring to notes of any kind.** Sure, you'll have your poster, but while you're speaking, your poster should serve as a visual aid that contains visualizations and summaries of key results. You can point to various figures and sections of your poster, but **make sure you are not simply reading off your poster – that's not engaging.**
+When practicing your elevator pitch, you may find it useful to use slides to _structure_ your presentation (though, of course, you will **not** be able to actually present the slides at the poster session). We suggested this approach in the [Quarter 2 Proposal Elevator Pitch](https://dsc-capstone.org/2026-27-ws/assignments/projects/q2-proposal/#tips) assignment in Quarter 1. **Ultimately, though, you'll need to be able to deliver your elevator pitch without referring to notes of any kind.** Sure, you'll have your poster, but while you're speaking, your poster should serve as a visual aid that contains visualizations and summaries of key results. You can point to various figures and sections of your poster, but **make sure you are not simply reading off your poster – that's not engaging.**
 
 The best way to prepare for the questions you'll receive at the showcase is to let your audiences during your practice runs ask questions, and come up with answers to all of them. This is why it's important to practice giving your pitch to different audiences – different audiences will be curious about different aspects of your project and will require different levels of detail to be satisfied. As we said in the Quarter 2 Proposal Elevator Pitch guidelines, **make sure that you can turn your pitch into a conversation if someone asks a question in the middle**.
 <br>
@@ -132,7 +132,7 @@ While the focus should be on visuals, your poster should also be self-contained 
 
 For actually creating your poster, you're free to use any tools you'd like, though two common choices are LaTeX and Google Slides/Powerpoint. You'll find templates in all sorts of formats online. For one, Kengchi Chang (a methodology TA) has provided links to [two LaTeX templates](https://github.com/KengChiChang/poster_templates) he has used; Example 1 looks like this:
 
-<center><img src="https://dsc-capstone.org/2024-25/assignments/projects/q2/assets/kengchi-example.png" width="75%"></center>
+<center><img src="https://dsc-capstone.org/2026-27-ws/assignments/projects/q2/assets/kengchi-example.png" width="75%"></center>
 
 {: .note }
 **Start early**. Figure out what content you'd like to put on your poster, and then try and find a template (or create your own) that works for your content.
@@ -151,13 +151,13 @@ Some requirements:
 
 <center markdown="1">
 
-Option 1: Blue and Gold (download high-res version <a href="https://dsc-capstone.org/2024-25/assets/images/hdsi-blue-gold.png">here</a>)<br><br>
+Option 1: Blue and Gold (download high-res version <a href="https://dsc-capstone.org/2026-27-ws/assets/images/hdsi-blue-gold.png">here</a>)<br><br>
 
-<img src="https://dsc-capstone.org/2024-25/assets/images/hdsi-blue-gold.png" width="250"><br><br>
+<img src="https://dsc-capstone.org/2026-27-ws/assets/images/hdsi-blue-gold.png" width="250"><br><br>
 
-Option 2: White (download high-res version <a href="https://dsc-capstone.org/2024-25/assets/images/hdsi-white.png">here</a>)<br>Yes, this is intentionally hard to see on a white background – only use this logo if the top of your poster is a dark color!<br><br>
+Option 2: White (download high-res version <a href="https://dsc-capstone.org/2026-27-ws/assets/images/hdsi-white.png">here</a>)<br>Yes, this is intentionally hard to see on a white background – only use this logo if the top of your poster is a dark color!<br><br>
 
-<img src="https://dsc-capstone.org/2024-25/assets/images/hdsi-white.png" width="250">
+<img src="https://dsc-capstone.org/2026-27-ws/assets/images/hdsi-white.png" width="250">
 
 </center>
 
@@ -166,7 +166,7 @@ Here's a barebones example of a poster that follows the branding and formatting 
 
 <center>
 
-<img src="https://dsc-capstone.org/2024-25/assets/images/poster-example.png" width="600">
+<img src="https://dsc-capstone.org/2026-27-ws/assets/images/poster-example.png" width="600">
 
 </center>
 
@@ -204,13 +204,13 @@ Then, consult the following links for additional guidance.
 ### Checkpoint and Submission
 
 {: .green }
-> **Poster Checkpoint (due Sunday, February 15th)**
+> **Poster Checkpoint (due TBD)**
 > 
 > For this checkpoint, all you need to do is submit a draft of your poster as a PDF. Your mentor will provide feedback on this draft.
 
 
 
-[Once again, you must place your print order with Triton Print for the poster by March 8th. Final submissions of the all capstone material will be due by March 8th 11.59pm](){: .btn .btn-blue }
+[Once again, you must place your print order with Triton Print for the poster by TBD. Final submissions of the all capstone material will be due by TBD](){: .btn .btn-blue }
 
 {: .red }
 **We will pay for the printing costs of your poster. Instructions have been posted on Piazza.**
