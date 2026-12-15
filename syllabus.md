@@ -39,13 +39,13 @@ Throughout Quarter 1, there is also a "methodology" component that supplements y
 
 Before the quarter begins:
 
-- Confirm the date and time of your discussion section on the [Enrollment](https://dsc-capstone.org/domains-winter-spring), as it may have been updated since you last checked.
+- Confirm the date and time of your discussion section on the [Domains Page](https://dsc-capstone.org/domains-winter-spring), as it may have been updated since you last checked.
     - **Note that sections begin the first week of classes** You **must** attend your discussion section each week. Your mentors will mark attendance for discussion sessions and any loss of attendance will reflect on the participation grade. 
-    - If your section is being held on Zoom, your mentor should reach out to you before your first section with the link. If you do not hear from your mentor before the quarter begins, reach out on your own. It is YOUR responsbility to get this set up with your mentor. 
+    - If your section is being held on Zoom, your mentor should reach out to you before your first section with the link. If you do not hear from your mentor before the quarter begins, reach out on your own. It is YOUR responsbility to get this set up with your mentor. Take initiative and set things up proactively.  
 - Note that there is **only one live lecture this quarter where I will go over the expectations and what you will be experiencing during these two quarters. Date and time TBA**. All other methodology instruction will be provided asynchronously on this website. 
 - Make sure you can access the following sites; email the instructor if you can't:
-    -  [Gradescope](#), where all assignments will be submitted.
-    - [Piazza](#), the discussion forum we will use for methodology. **All class-wide announcements will only be posted here!**
+    -  [Gradescope](https://www.gradescope.com/courses/1457560), where all assignments will be submitted.
+    - [Piazza](https://piazza.com/ucsd/winter2027/dsc180a_wi27_001/home), the discussion forum we will use for methodology. **All class-wide announcements will only be posted here!**
 
 Note that we will **not** be using Canvas at all this quarter.
 
@@ -77,7 +77,7 @@ Based on feedback from prior iterations of the capstone, we've decided to delive
 
 ### Discussion (Domain)
 
-Each week, you will meet with your domain mentor for an hour in discussion section. You can see the time of your discussion meeting on the [Enrollment](https://dsc-capstone.org/domains-winter-spring) page.  **Attendance in discussion section is mandatory, and you must notify your mentor in advance if you can't make it in a particular week. Any unexplained absences will reflect on your grade for the quarter** 
+Each week, you will meet with your domain mentor in discussion section.  **Attendance in discussion section is mandatory, and you must notify your mentor in advance if you can't make it in a particular week. Any unexplained absences will reflect on your grade for the quarter** 
 
 Each week, your domain mentor will assign you a combination of readings and tasks to complete, along with "participation" questions to answer to ensure that you've engaged with the material. You must complete these participation questions **24 hours before discussion**, as your responses to them will drive the class discussion. Your mentor may provide you with specific participation questions to answer; if not, you should answer [these](https://dsc-capstone.org/2026-27-ws/assignments/participation/q1) "default" participation questions. You should complete the other tasks they assign you before discussion as well, though you may not have to submit them anywhere. Later in the quarter, you will brainstorm project proposals in discussion as well.
 
