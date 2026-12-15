@@ -16,21 +16,21 @@ You will have to produce four main deliverables for your Quarter 2 Project. Each
 
 | | Checkpoint Due Date | Final Due Date |
 | --- |:---|:---|
-| [**Report**](report) | Sunday, February 15th | Sunday, March 8th |
-| [**Code**](code) | Sunday, February 15th | Sunday, March 8th |
-| [**Website**](website) | Sunday, February 22nd | Sunday, March 8th |
-| [**Poster and Presentation**](poster-presentation) | Poster checkpoint due Sunday, February 22nd<br>Presentation checkpoint delivered in Week 9 | Poster due Sunday, March 8th<br>Presentation will be at [**capstone showcase on Friday, March 13th**](https://dsc-capstone.org/showcase-26) |
+| [**Report**](report) | TBD | TBD |
+| [**Code**](code) | TBD | TBD |
+| [**Website**](website) | TBD | TBD |
+| [**Poster and Presentation**](poster-presentation) | Poster checkpoint due TBD<br>Presentation checkpoint delivered in Week 9 | Poster due TBD<br>Presentation will be at [**capstone showcase**](#) |
 
 {: .red }
 **Make sure to click and thoroughly read through all four pages linked in the first column of the table above!**
 
 Roughly speaking, you'll spend the first half of the quarter working on your project, and the second half preparing your deliverables and rehearsing your presentation. All deliverables have an accompanying checkpoint, which serve to ensure that you're on track to finish all components in time and to give you an opportunity to receive feedback from your mentor and methodology staff.
 
-All deliverables and checkpoints must be submitted as a group on Gradescope. Each deliverable will be graded using the same [A/B/C/F rubric](https://dsc-capstone.org/2025-26/syllabus#general-rubric) from Quarter 1; different group members _can_ end up with different grades for the same work, depending on the answers to the weekly [participation](https://dsc-capstone.org/2025-26/assignments/participation/q2) questions and weekly check-ins with the TA.
+All deliverables and checkpoints must be submitted as a group on Gradescope. Each deliverable will be graded using the same [A/B/C/F rubric](https://dsc-capstone.org/2026-27-ws/syllabus#general-rubric) from Quarter 1; different group members _can_ end up with different grades for the same work, depending on the answers to the weekly [participation](https://dsc-capstone.org/2026-27-ws/assignments/participation/q2) questions and weekly check-ins with the TA.
 
-The deadlines for each deliverable and checkpoint are above and on the [course homepage](https://dsc-capstone.org/2025-26/). To reiterate, the most important dates are:
-  - **Friday, March 13th**, which is when the [**in-person capstone showcase**](https://dsc-capstone.org/showcase-26) is. This will be attended by UCSD faculty and students, and HDSI industry partners. All capstone students will be required to present their poster either during your assigned block; we will assign groups to blocks sometime in February.
-  - **Sunday, March 8th at 11:59PM**, the deadline by which you must submit to us a PDF of the poster you will present at the capstone showcase. We are coordinating a bulk order with campus printing services and they may not be able to print your poster in time if we receive it any later than that. (You will not have to pay for your poster.)
+The deadlines for each deliverable and checkpoint are above and on the [course homepage](https://dsc-capstone.org/2026-27-ws/). To reiterate, the most important dates are:
+  - **TBD**, which is when the [**in-person capstone showcase**]() is. This will be attended by UCSD faculty and students, and HDSI industry partners. All capstone students will be required to present their poster either during your assigned block; we will assign groups to blocks toward the end of the quarter.
+  - **TBD**, the deadline by which you must submit to us a PDF of the poster you will present at the capstone showcase. We are coordinating a bulk order with campus printing services and they may not be able to print your poster in time if we receive it any later than that. (You will not have to pay for your poster.)
 
 {: .note }
 DSC 180B is a 4-unit course, which per campus rules means you should expect to spend 12 hours per week on it total. Remember that your goal in DSC 180B is to produce a capstone project you'll be proud to show others and look back at in the future, _not_ just to receive an A.
@@ -46,7 +46,7 @@ Why so many deliverables? The idea is that your report, poster, and website all 
 - For your poster, your audience is industry partners, faculty, and pre-senior data science students. These individuals may know some details of the methods you're using, but won't necessarily have the background you have by taking DSC 80, 100, 102, 106, 140A, etc.
 - For your website, your audience is the general public.
 
-Before starting to work on any of these deliverables, read the rest of this page, in addition to rereading [Lesson 4](https://dsc-capstone.org/2024-25/lessons/04), on Effective Communication and Scientific Writing.
+Before starting to work on any of these deliverables, read the rest of this page, in addition to rereading [Lesson 4](https://dsc-capstone.org/2026-27-ws/lessons/04), on Effective Communication and Scientific Writing.
 
 ### Knowing Your Audience
 
@@ -73,7 +73,7 @@ For each of the target audiences below, we'll discuss what you'll focus on in yo
 
 ### Providing Context
 
-In [Lesson 4](https://dsc-capstone.org/2024-25/lessons/04), we emphasized the importance of starting broad and gradually providing more details, when writing an introduction or providing an elevator pitch.
+In [Lesson 4](https://dsc-capstone.org/2026-27-ws/lessons/04), we emphasized the importance of starting broad and gradually providing more details, when writing an introduction or providing an elevator pitch.
 
 <center><img src="https://simplyeducate.me//wp-content/uploads/2014/03/general-to-specific.png" width="40%"><br>(<a href="https://simplyeducate.me//wp-content/uploads/2014/03/general-to-specific.png">source</a>)</center>
 
@@ -81,7 +81,7 @@ In such cases, you should expect to spend **about 50%** of your time introducing
 
 The definition of "broad" depends on the audience. To a trained data scientist, "broad" might refer to how your project fits into your field, whereas to the general public, "broad" might refer to how your field fits into the world as a whole; you can't expect the general public to know much about your field a priori.
 
-In [Lesson 4](https://dsc-capstone.org/2024-25/lessons/04), we also introduced the related **context, content, conclusion** approach to structuring scientific communication. At the time, we brought this up in the context (no pun intended) of scientific papers, but it's also useful when structuring oral presentations and websites. This model allows you to bring your audience gently up to speed with your work – it's important to remember that they're just hearing about your work for the first time, and haven't spent the past few months working on it.
+In [Lesson 4](https://dsc-capstone.org/2026-27-ws/lessons/04), we also introduced the related **context, content, conclusion** approach to structuring scientific communication. At the time, we brought this up in the context (no pun intended) of scientific papers, but it's also useful when structuring oral presentations and websites. This model allows you to bring your audience gently up to speed with your work – it's important to remember that they're just hearing about your work for the first time, and haven't spent the past few months working on it.
 
 - **Context**: Tell the audience what you are going to tell them – tell them why they should care.
 - **Content**: Tell them about your approach and results.
