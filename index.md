@@ -93,7 +93,7 @@ nav_order: 1
     </thead>
     <tbody> 
         <tr>
-            <td>0</td>
+            <td>1</td>
             <td>Live on Thursday, January 7th, 2027 at 5pm: <a href="https://docs.google.com/presentation/d/15i-XM3iOhB1bxJ1kFUMPBcbPgwsk53dheU6IL9mUcAw/present">Introduction</a><br>Read the <a href="https://dsc-capstone.org/2026-27-ws/syllabus"> Syllabus</a> <br><a href="lessons/01a">AWS Fundamentals: S3 and EC2</a></td>
             <td></td>
             <td></td>
