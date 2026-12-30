@@ -38,18 +38,26 @@
     {% endif %}
 
 
+    {% if page.ohs %}
     <h3> Office Hours 🙋 </h3>
-    {%if page.ohs %}
     <p title="Office Hours">{{ page.ohs }}</p>
     {% endif %}
 
     
+    {% if page.hometown or page.askabout or page.foodemoji or page.food %}
     <h6>Personal Life</h6>
+    {% endif %}
+    {% if page.hometown %}
     <p title="Hometown">🏠 {{ page.hometown }}</p>
+    {% endif %}
 
+    {% if page.askabout %}
     <p title="Outside of the classroom, ask me about...">🙋 {{ page.askabout }}</p>
+    {% endif %}
 
+    {% if page.foodemoji or page.food %}
     <p title="Favorite food in San Diego">{{ page.foodemoji }} {{ page.food }}</p>
+    {% endif %}
 
     <!-- {{ content }} -->
     
